@@ -1,0 +1,11 @@
+[
+  { "id": "w1", "title": "Marigold Archway", "category": "Wedding", "image": "/images/portfolio/wedding-2.jpg", "span": "tall", "tags": ["Marigold", "Outdoor"], "blurb": "A cascading marigold and rose archway under amber bistro lights." },
+  { "id": "n1", "title": "Ivory Nikah", "category": "Nikah", "image": "/images/portfolio/nikah-1.jpg", "span": "wide", "tags": ["Minimal", "Ivory"], "blurb": "A serene ivory & gold nikah setting with hand-pleated drapery." },
+  { "id": "b1", "title": "Pastel Celebration", "category": "Birthday", "image": "/images/portfolio/birthday-1.jpg", "span": "normal", "tags": ["Pastel", "Canopy"], "blurb": "Soft pastels under a hand-built canopy of seasonal blooms." },
+  { "id": "e1", "title": "Engagement in Bloom", "category": "Engagement", "image": "/images/portfolio/engagement-1.jpg", "span": "normal", "tags": ["Floral", "Romantic"], "blurb": "A blush ring ceremony framed by suspended florals." },
+  { "id": "l1", "title": "Crystal Reception", "category": "Luxury Events", "image": "/images/portfolio/luxury-1.jpg", "span": "tall", "tags": ["Crystal", "Gold"], "blurb": "Cascading crystals and warm gold uplights for a regal reception." },
+  { "id": "w2", "title": "Garden Vows", "category": "Wedding", "image": "/images/portfolio/wedding-1.jpg", "span": "wide", "tags": ["Garden", "Heritage"], "blurb": "An open-air ceremony framed by heritage walls and florals." },
+  { "id": "n2", "title": "Emerald Nikah", "category": "Nikah", "image": "/images/portfolio/nikah-2.jpg", "span": "normal", "tags": ["Emerald", "Gold"], "blurb": "Deep emerald drapery with antique gold accents." },
+  { "id": "l2", "title": "Royal Sangeet", "category": "Luxury Events", "image": "/images/portfolio/luxury-2.jpg", "span": "wide", "tags": ["Royal", "Lights"], "blurb": "A royal sangeet stage layered with brass and warm lights." },
+  { "id": "b2", "title": "Haldi Morning", "category": "Birthday", "image": "/images/portfolio/birthday-2.jpg", "span": "tall", "tags": ["Haldi", "Marigold"], "blurb": "A sun-soaked morning of marigold and turmeric, dressed in detail." }
+]

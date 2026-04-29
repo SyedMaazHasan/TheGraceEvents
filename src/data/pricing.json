@@ -1,0 +1,44 @@
+[
+  {
+    "id": "essence",
+    "name": "The Essence",
+    "starting": "₹75,000",
+    "tagline": "Intimate gatherings, beautifully styled.",
+    "includes": [
+      "Stage / backdrop styling",
+      "Floral arrangement (curated)",
+      "Entrance & welcome decor",
+      "Ambient lighting setup",
+      "On-day styling team"
+    ]
+  },
+  {
+    "id": "signature",
+    "name": "The Signature",
+    "starting": "₹1,80,000",
+    "featured": true,
+    "tagline": "Our most-loved full-event experience.",
+    "includes": [
+      "Custom mood-board & 3D preview",
+      "Premium florals & drapery",
+      "Mandap / nikah stage build",
+      "Layered lighting design",
+      "Guest seating & table styling",
+      "Dedicated event director"
+    ]
+  },
+  {
+    "id": "luxe",
+    "name": "The Heirloom",
+    "starting": "₹4,50,000+",
+    "tagline": "A no-limits cinematic celebration.",
+    "includes": [
+      "Bespoke set-design & build",
+      "Imported florals & chandeliers",
+      "Multi-zone lighting & effects",
+      "Custom monograms & signage",
+      "Full venue transformation",
+      "Concierge planning team"
+    ]
+  }
+]

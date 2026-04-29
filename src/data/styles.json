@@ -1,0 +1,37 @@
+[
+  {
+    "id": "royal-floral",
+    "name": "Royal Floral",
+    "image": "/images/styles/royal-floral.jpg",
+    "tagline": "Cascading marigolds, roses & cinematic gold light.",
+    "description": "Inspired by Mughal courtyards — layered florals, brass accents and warm amber wash that turn every aisle into a procession."
+  },
+  {
+    "id": "minimal-nikah",
+    "name": "Minimal Nikah",
+    "image": "/images/styles/minimal-nikah.jpg",
+    "tagline": "Quiet ivory, hand-pleated drapery, candle glow.",
+    "description": "A devotional palette of ivory, oat and antique gold — sculptural florals and pillar candles for a spiritual stillness."
+  },
+  {
+    "id": "luxury-lights",
+    "name": "Luxury Lights",
+    "image": "/images/styles/luxury-lights.jpg",
+    "tagline": "Crystal canopies & fairy-lit ceilings.",
+    "description": "Suspended chandeliers, fibre-optic stars and a sea of bistro bulbs — a room that breathes warm, cinematic light."
+  },
+  {
+    "id": "pastel-wedding",
+    "name": "Pastel Wedding",
+    "image": "/images/styles/pastel-wedding.jpg",
+    "tagline": "Blush, peach & dusty rose romance.",
+    "description": "Soft pastels with hand-painted backdrops, sheer organza and seasonal blooms — a daylight romance, gently lit."
+  },
+  {
+    "id": "regal-engagement",
+    "name": "Regal Engagement",
+    "image": "/images/styles/regal-engagement.jpg",
+    "tagline": "Velvet seating, monogram backdrops, brass.",
+    "description": "An intimate setting with deep jewel tones, custom monograms and rich textures — built for the closest moments."
+  }
+]
